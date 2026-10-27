@@ -3,7 +3,7 @@
   <name>Odyssey Transport Shuttle Pro - 更多穿梭机强化</name>
   <author>Estrella6066</author>
   <packageId>Estrella6066.odysseyTransportShuttleEnhanced</packageId>
-  <modVersion>1.0.0</modVersion>
+  <modVersion>1.1.0</modVersion>
   <supportedVersions>
     <li>1.6</li>
     <li>1.7</li>
@@ -18,8 +18,9 @@
 [h3]优化载具 - 机械师飞船[/h3]
 机械师飞船可以绑定一名机械师。只有机械师和机械族能驾驶它。
 机械师飞船不能像太空无人机那样自动卸货，因为它主要用于运送机械族。
-每艘机械师飞船可以给机械师增加 8 点机械带宽，最多绑定 3 艘。
-绑定飞船的机械师可以在这艘飞船附近指挥自己的机械族，范围与其自身的可控范围相同。
+每艘机械师飞船为绑定的机械师提供 8 点机械带宽。一名机械师最多绑定 3 艘机械师飞船。
+绑定这艘飞船的机械师，可以在飞船附近指挥自己的机械族，指挥范围与这名机械师自身的可控范围相同。
+这些机械族处于护卫模式时，身在这艘飞船指挥范围内的工作机械族会在该范围内接手工作。离开该范围之后，这些机械族仍会跟随机械师，并在机械师附近作战。
 
 请放在 Odyssey Transport Shuttle 后面。不要和 Odyssey Transport Shuttle 简体中文同时启用，两边都会写入同一套简体中文。
 
@@ -36,8 +37,9 @@ You can send it to hand over cargo, give gifts, or dump waste. It finishes these
 [h3]Enhanced vehicle — Mechanitor ship[/h3]
 A mechanitor ship can be bound to one mechanitor. Only a mechanitor or a mechanoid can pilot it.
 A mechanitor ship cannot unload cargo on its own the way a transport drone can, because it is mainly used to carry mechanoids.
-Each mechanitor ship gives the mechanitor 8 bandwidth.
-A mechanitor bound to the ship can command their own mechanoids near that ship, within the same range they can already command around themselves.
+Each bound mechanitor ship gives that mechanitor 8 bandwidth. One mechanitor can bind at most 3 mechanitor ships.
+A mechanitor bound to this ship can command their own mechanoids near the ship. That command range matches the command range the mechanitor already has around themselves.
+When those mechanoids are in escort mode, work mechanoids that stand inside this ship's command range take jobs inside that range. After they leave that range, those mechanoids keep following the mechanitor and fight near the mechanitor.
 
 Load this mod after Odyssey Transport Shuttle. Do not enable it together with Odyssey Transport Shuttle 简体中文. Both mods write the same Simplified Chinese text.
   </description>

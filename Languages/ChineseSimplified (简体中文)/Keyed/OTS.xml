@@ -2,7 +2,7 @@
 <LanguageData>
   <OTS.BindTo>绑定至</OTS.BindTo>
   <OTS.RebindTo>重新绑定</OTS.RebindTo>
-  <OTS.BindDesc>把这艘机械师飞船绑定给一名机械师。这艘飞船会为机械师提供{0}点机械带宽，并作为基站提供额外的指挥范围，使得机械师可以指挥飞船周围的机械族。如果被解绑，飞船将需要{1}的时间来重置状态，期间无法使用，也无法绑定。</OTS.BindDesc>
+  <OTS.BindDesc>把这艘机械师飞船绑定给一名机械师。这艘飞船为这名机械师提供{0}点机械带宽，并作为基站提供额外的指挥范围，使这名机械师可以指挥飞船周围的机械族。这些机械族处于护卫模式时，身在飞船指挥范围内的工作机械族会在该范围内接手工作。如果被解绑，飞船将需要{1}的时间来重置状态，期间无法使用，也无法绑定。</OTS.BindDesc>
   <OTS.Unbind>解除绑定</OTS.Unbind>
   <OTS.Unbound>未绑定</OTS.Unbound>
   <OTS.BoundTo>已绑定：{0}</OTS.BoundTo>

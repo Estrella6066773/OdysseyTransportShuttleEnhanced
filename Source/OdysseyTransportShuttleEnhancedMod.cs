@@ -7,9 +7,10 @@ namespace OdysseyTransportShuttleEnhanced
     /// <summary>
     /// 模组入口。游戏在 LoadedModManager.CreateModClasses 里构造本类，构造函数里 PatchAll。
     ///
-    /// 联动关系：补丁分两路。Patch_Pilot 改 CompShuttle.HasPilot / CanLaunch，决定谁能让飞船起飞。
+    /// 联动关系：补丁分三路。Patch_Pilot 改 CompShuttle.HasPilot / CanLaunch，决定谁能让飞船起飞。
     /// Patch_CommandRange 改 Pawn_MechanitorTracker.CanCommandTo 和 DrawCommandRadius，
-    /// 让绑定者在机械师飞船旁边多出一圈可控范围。带宽和绑定名单在 Hediff_MechanitorShuttleLink，
+    /// 让绑定者在机械师飞船旁边多出一圈可控范围。Patch_EscortWorkNearShip 让护卫模式下的工作机械族
+    /// 在飞船指挥圈内照常接活。带宽和绑定名单在 Hediff_MechanitorShuttleLink，
     /// 由 CompMechanitorShuttleLink 的操作按钮写入。
     ///
     /// 注意：HarmonyId 与 About.xml 的 packageId 相同。补丁必须在构造函数里挂上。

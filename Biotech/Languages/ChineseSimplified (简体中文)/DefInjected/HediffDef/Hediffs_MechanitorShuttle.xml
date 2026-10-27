@@ -2,6 +2,6 @@
 <LanguageData>
 
   <OTS_MechanitorShuttleBandwidth.label>机械师飞船</OTS_MechanitorShuttleBandwidth.label>
-  <OTS_MechanitorShuttleBandwidth.description>这名机械师绑定了机械师飞船。每艘处于绑定中的机械师飞船为这名机械师提供 8 点机械带宽。在飞船所在的同一张地图上，这名机械师可以在飞船附近指挥自己的机械族，指挥范围与这名机械师自身的可控范围相同。</OTS_MechanitorShuttleBandwidth.description>
+  <OTS_MechanitorShuttleBandwidth.description>这名机械师绑定了机械师飞船。每艘处于绑定中的机械师飞船为这名机械师提供 8 点机械带宽。在飞船所在的同一张地图上，这名机械师可以在飞船附近指挥自己的机械族，指挥范围与这名机械师自身的可控范围相同。这些机械族处于护卫模式时，身在飞船指挥范围内的工作机械族会在该范围内接手工作。</OTS_MechanitorShuttleBandwidth.description>
 
 </LanguageData>

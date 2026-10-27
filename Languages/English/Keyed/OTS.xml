@@ -2,7 +2,7 @@
 <LanguageData>
   <OTS.BindTo>Bind to</OTS.BindTo>
   <OTS.RebindTo>Rebind to</OTS.RebindTo>
-  <OTS.BindDesc>Bind this mechanitor ship to a mechanitor. This ship gives the mechanitor {0} bandwidth and serves as a base station with extra command range, so the mechanitor can command mechanoids around the ship. If the ship is unbound, it needs {1} to reset. During that time, the ship cannot be used and cannot be bound.</OTS.BindDesc>
+  <OTS.BindDesc>Bind this mechanitor ship to a mechanitor. This ship gives that mechanitor {0} bandwidth and serves as a base station with extra command range, so that mechanitor can command mechanoids around the ship. When those mechanoids are in escort mode, work mechanoids that stand inside the ship's command range take jobs inside that range. If the ship is unbound, it needs {1} to reset. During that time, the ship cannot be used and cannot be bound.</OTS.BindDesc>
   <OTS.Unbind>Unbind</OTS.Unbind>
   <OTS.Unbound>Unbound</OTS.Unbound>
   <OTS.BoundTo>Bound: {0}</OTS.BoundTo>
