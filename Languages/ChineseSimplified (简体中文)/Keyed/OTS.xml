@@ -24,4 +24,7 @@
 
 现在你的穿梭机已经解体，其原材料和所有物品都会空投到目的地。</OTS.ShuttleScrapped>
   <OTS.BindLimit>一名机械师最多绑定{0}艘机械师飞船。</OTS.BindLimit>
+  <OTS.CaptureToShuttle>俘虏{0}到{1}</OTS.CaptureToShuttle>
+  <OTS.ArrestToShuttle>尝试逮捕{0}到{2}（接受概率{1}）</OTS.ArrestToShuttle>
+  <OTS.ShuttleNoMass>这艘穿梭机载重不够。</OTS.ShuttleNoMass>
 </LanguageData>

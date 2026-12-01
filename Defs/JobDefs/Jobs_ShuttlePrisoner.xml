@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>OTS_CaptureToShuttle</defName>
+    <driverClass>OdysseyTransportShuttleEnhanced.JobDriver_TakeToShuttlePrisoner</driverClass>
+    <reportString>capturing TargetA to TargetB.</reportString>
+    <alwaysShowWeapon>true</alwaysShowWeapon>
+    <makeTargetPrisoner>true</makeTargetPrisoner>
+    <casualInterruptible>false</casualInterruptible>
+    <dropThingBeforeJob>false</dropThingBeforeJob>
+    <carryThingAfterJob>true</carryThingAfterJob>
+  </JobDef>
+
+  <JobDef>
+    <defName>OTS_ArrestToShuttle</defName>
+    <driverClass>OdysseyTransportShuttleEnhanced.JobDriver_TakeToShuttlePrisoner</driverClass>
+    <reportString>arresting TargetA to TargetB.</reportString>
+    <alwaysShowWeapon>true</alwaysShowWeapon>
+    <makeTargetPrisoner>true</makeTargetPrisoner>
+    <casualInterruptible>false</casualInterruptible>
+    <dropThingBeforeJob>false</dropThingBeforeJob>
+    <carryThingAfterJob>true</carryThingAfterJob>
+  </JobDef>
+</Defs>

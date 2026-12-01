@@ -24,4 +24,7 @@
 
 Your shuttle has now broken apart. Its raw materials and everything it carried will be airdropped at the destination.</OTS.ShuttleScrapped>
   <OTS.BindLimit>A mechanitor can bind at most {0} mechanitor ships.</OTS.BindLimit>
+  <OTS.CaptureToShuttle>Capture {0} to {1}</OTS.CaptureToShuttle>
+  <OTS.ArrestToShuttle>Try to arrest {0} to {2} ({1} chance)</OTS.ArrestToShuttle>
+  <OTS.ShuttleNoMass>This shuttle cannot carry that much mass.</OTS.ShuttleNoMass>
 </LanguageData>

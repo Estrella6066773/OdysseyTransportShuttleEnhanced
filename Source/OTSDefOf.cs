@@ -15,6 +15,10 @@ namespace OdysseyTransportShuttleEnhanced
         [MayRequireBiotech]
         public static HediffDef OTS_MechanitorShuttleBandwidth;
 
+        public static JobDef OTS_CaptureToShuttle;
+
+        public static JobDef OTS_ArrestToShuttle;
+
         static OTSDefOf()
         {
             DefOfHelper.EnsureInitializedInCtor(typeof(OTSDefOf));

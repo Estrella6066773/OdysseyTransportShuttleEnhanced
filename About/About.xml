@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Odyssey Transport Shuttle Pro - 更多穿梭机强化</name>
   <author>Estrella6066</author>
@@ -8,41 +8,44 @@
     <li>1.6</li>
     <li>1.7</li>
   </supportedVersions>
-  <description>在 Odyssey Transport Shuttle 的基础上增加了更多功能，自带简体中文和英文。
+  <description><![CDATA[【简介】
+这是一款穿梭机扩展模组，在 Odyssey Transport Shuttle 基础上提供了额外能力：无需驾驶员的自动交货无人机、可绑定机械师的飞船、更宽的起落占地判定，以及把玩家穿梭机当作俘虏去向。自带简体中文与英文。
 
-[h3]优化载具 - 太空无人机[/h3]
-太空无人机不需要驾驶员，可以自动在目的地往返。
-你可以派它去提交货物，赠送礼物，或是丢弃垃圾，它会自动完成这些任务并返回。但如果你不希望这么做，就别把不该放的东西放进去。
-[i]（修改了建造材料，如果你安装了生物技术dlc，那么建造它额外需要3个初级核心，因为可复用还能交货的空投仓实在是太爽了）[/i]
+Adds drone delivery, a bindable mechanitor ship, escort work inside that ship's command range, a wider landing-footprint check, and capture or arrest into a player shuttle on top of Odyssey Transport Shuttle. Includes Simplified Chinese and English.
 
-[h3]优化载具 - 机械师飞船[/h3]
-机械师飞船可以绑定一名机械师。只有机械师和机械族能驾驶它。
-机械师飞船不能像太空无人机那样自动卸货，因为它主要用于运送机械族。
-每艘机械师飞船为绑定的机械师提供 8 点机械带宽。一名机械师最多绑定 3 艘机械师飞船。
-绑定这艘飞船的机械师，可以在飞船附近指挥自己的机械族，指挥范围与这名机械师自身的可控范围相同。
-这些机械族处于护卫模式时，身在这艘飞船指挥范围内的工作机械族会在该范围内接手工作。离开该范围之后，这些机械族仍会跟随机械师，并在机械师附近作战。
+【功能】
+本模组利用了 Odyssey Transport Shuttle 的贴图与材质，并在此基础上给额外的飞行器添加了功能：
 
-请放在 Odyssey Transport Shuttle 后面。不要和 Odyssey Transport Shuttle 简体中文同时启用，两边都会写入同一套简体中文。
+<h3>太空无人机</h3>
+不需要驾驶员，可自行飞往目的地并返回。
+可派它提交货物、赠送礼物或丢弃垃圾；任务完成后飞机空载返回。若不希望自动交货，则不要把不该送出的东西放进去。
+已安装生物技术扩展时，建造额外需要 3 个初级核心。
 
----
+<h3>机械师飞船</h3>
+可绑定一名机械师；仅机械师或机械族可驾驶。
+不能像无人机那样自动卸货，主要用于运送机械族。
+每艘将为绑定的机械师提供 8 点机械带宽；同一位机械师最多绑定 3 艘。绑定者在飞船附近、以自身可控范围指挥自己的机械族。这些机械族处于护卫模式时，身在这艘飞船指挥范围内的工作机械族会在该范围内接手工作。离开该范围之后，这些机械族仍会跟随机械师，并在机械师附近作战。
 
+<h3>起落占地</h3>
+任何穿梭机落地时，地下电缆、VE 管道、挂壁建筑（壁灯、氧气泵等）和地板造物（建筑地毯、嵌地灯）将不再挡住落点；落地后它们与穿梭机叠在同一格，不会被拆掉。原版地毯是地形，本来就不挡。墙、冷却器、工作台和落地灯仍将阻挡。
 
-This mod adds more features on top of Odyssey Transport Shuttle, and it includes Simplified Chinese and English.
+<h3>俘虏与逮捕</h3>
+玩家自己的穿梭机可以当作俘虏去向。右键倒地的可俘虏小人，能把人俘虏进某一艘穿梭机；右键可逮捕的小人，能把人逮捕进某一艘穿梭机。已经抱着人时，右键那艘穿梭机也可以。人会装进货舱，并成为殖民地俘虏。原版送去俘虏床的命令仍然保留。任务穿梭机不能这样用。载重不够时命令会变灰。
 
-[h3]Enhanced vehicle — Transport drone[/h3]
-A transport drone needs no pilot. It can fly to a destination and return on its own.
-You can send it to hand over cargo, give gifts, or dump waste. It finishes these jobs on its own and returns. If you do not want that to happen, do not put in anything that should not go in.
-[i](The build cost has been changed. If the Biotech DLC is installed, building it also requires 3 basic subcores, because a reusable transport pod that can still deliver cargo is simply too good.)[/i]
+启用时请将本模组排在 Harmony 与 Odyssey Transport Shuttle 之后。需要奥德赛扩展；机械师飞船相关能力另需生物技术扩展。
 
-[h3]Enhanced vehicle — Mechanitor ship[/h3]
-A mechanitor ship can be bound to one mechanitor. Only a mechanitor or a mechanoid can pilot it.
-A mechanitor ship cannot unload cargo on its own the way a transport drone can, because it is mainly used to carry mechanoids.
-Each bound mechanitor ship gives that mechanitor 8 bandwidth. One mechanitor can bind at most 3 mechanitor ships.
-A mechanitor bound to this ship can command their own mechanoids near the ship. That command range matches the command range the mechanitor already has around themselves.
-When those mechanoids are in escort mode, work mechanoids that stand inside this ship's command range take jobs inside that range. After they leave that range, those mechanoids keep following the mechanitor and fight near the mechanitor.
+【注意】
+不要与 Odyssey Transport Shuttle 简体中文同时启用：两边都将写入同一套简体中文。
 
-Load this mod after Odyssey Transport Shuttle. Do not enable it together with Odyssey Transport Shuttle 简体中文. Both mods write the same Simplified Chinese text.
-  </description>
+【更新日志】
+2026-12-02 — 玩家自己的穿梭机已能用来俘虏和逮捕。殖民者右键倒地、可以俘虏的人，就能把人送进某一艘穿梭机的货舱；右键可以逮捕的人，就能把人逮捕后送进货舱。这个人已经在殖民者怀里时，右键那艘穿梭机，也能装进去。把人送去俘虏床的原版命令不受影响。
+2026-12-02 — 穿梭机落地时，建筑地毯和嵌地灯已不再挡住落点，落地之后仍留在原地。落地灯仍会挡住落点。
+2026-11-30 — 本模组的介绍已改成给玩家看的写法，并写上了工坊页面里的建造花费、Odyssey Transport Shuttle 的航程与载重，以及一名机械师最多绑定三艘机械师飞船。
+
+2026-12-02 — A shuttle you own can now be used to capture and arrest. Right-click a downed pawn who can be captured to load them into a shuttle's cargo hold. Right-click a pawn who can be arrested to arrest them and load them into the hold. If that person is already being carried, right-click the shuttle to load them. The original order that sends someone to a prisoner bed is unchanged.
+2026-12-02 — When a shuttle lands, building carpets and recessed lights no longer block the landing spot, and they stay where they are. Standing lamps still block the spot.
+2026-11-30 — The description was rewritten for players. It now states the workshop build cost, the range and cargo capacity of Odyssey Transport Shuttle, and the limit of three mechanitor ships for one mechanitor.
+]]></description>
   <incompatibleWith>
     <li>Estrella6066.odysseyTransportShuttle.zh</li>
   </incompatibleWith>
