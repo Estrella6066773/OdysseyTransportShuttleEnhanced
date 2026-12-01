@@ -11,7 +11,7 @@
   <description><![CDATA[【简介】
 这是一款穿梭机扩展模组，在 Odyssey Transport Shuttle 基础上提供了额外能力：无需驾驶员的自动交货无人机、可绑定机械师的飞船、更宽的起落占地判定，以及把玩家穿梭机当作俘虏去向。自带简体中文与英文。
 
-Adds drone delivery, a bindable mechanitor ship, escort work inside that ship's command range, a wider landing-footprint check, and capture or arrest into a player shuttle on top of Odyssey Transport Shuttle. Includes Simplified Chinese and English.
+Adds drone delivery, a bindable mechanitor ship that acts as a cross-map signal base station, escort work inside that ship's control range, a wider landing-footprint check, and capture or arrest into a player shuttle on top of Odyssey Transport Shuttle. Includes Simplified Chinese and English.
 
 【功能】
 本模组利用了 Odyssey Transport Shuttle 的贴图与材质，并在此基础上给额外的飞行器添加了功能：
@@ -24,7 +24,7 @@ Adds drone delivery, a bindable mechanitor ship, escort work inside that ship's 
 <h3>机械师飞船</h3>
 可绑定一名机械师；仅机械师或机械族可驾驶。
 不能像无人机那样自动卸货，主要用于运送机械族。
-每艘将为绑定的机械师提供 8 点机械带宽；同一位机械师最多绑定 3 艘。绑定者在飞船附近、以自身可控范围指挥自己的机械族。这些机械族处于护卫模式时，身在这艘飞船指挥范围内的工作机械族会在该范围内接手工作。离开该范围之后，这些机械族仍会跟随机械师，并在机械师附近作战。
+每艘将为绑定的机械师提供 8 点机械带宽；同一位机械师最多绑定 3 艘。飞船可以作为信号基站，以自身为中心给绑定者提供一个额外的机械族控制范围，半径与绑定者自身提供的半径相同。这个效果可以跨越地图生效。这些机械族处于护卫模式时，身在这艘飞船控制范围内的工作机械族会在该范围内接手工作。离开该范围之后，这些机械族仍会跟随机械师，并在机械师附近作战。
 
 <h3>起落占地</h3>
 任何穿梭机落地时，地下电缆、VE 管道、挂壁建筑（壁灯、氧气泵等）和地板造物（建筑地毯、嵌地灯）将不再挡住落点；落地后它们与穿梭机叠在同一格，不会被拆掉。原版地毯是地形，本来就不挡。墙、冷却器、工作台和落地灯仍将阻挡。
@@ -38,10 +38,12 @@ Adds drone delivery, a bindable mechanitor ship, escort work inside that ship's 
 不要与 Odyssey Transport Shuttle 简体中文同时启用：两边都将写入同一套简体中文。
 
 【更新日志】
+2026-12-02 — 机械师飞船作为信号基站，以自身为中心给绑定者再提供一圈机械族控制范围，半径与绑定者自身的控制范围相同。这圈范围可以跨地图生效。
 2026-12-02 — 玩家自己的穿梭机已能用来俘虏和逮捕。殖民者右键倒地、可以俘虏的人，就能把人送进某一艘穿梭机的货舱；右键可以逮捕的人，就能把人逮捕后送进货舱。这个人已经在殖民者怀里时，右键那艘穿梭机，也能装进去。把人送去俘虏床的原版命令不受影响。
 2026-12-02 — 穿梭机落地时，建筑地毯和嵌地灯已不再挡住落点，落地之后仍留在原地。落地灯仍会挡住落点。
 2026-11-30 — 本模组的介绍已改成给玩家看的写法，并写上了工坊页面里的建造花费、Odyssey Transport Shuttle 的航程与载重，以及一名机械师最多绑定三艘机械师飞船。
 
+2026-12-02 — A mechanitor ship acts as a signal base station. It gives the bound mechanitor an extra mechanoid control range centered on the ship, with the same radius as the mechanitor's own range. This range works across maps.
 2026-12-02 — A shuttle you own can now be used to capture and arrest. Right-click a downed pawn who can be captured to load them into a shuttle's cargo hold. Right-click a pawn who can be arrested to arrest them and load them into the hold. If that person is already being carried, right-click the shuttle to load them. The original order that sends someone to a prisoner bed is unchanged.
 2026-12-02 — When a shuttle lands, building carpets and recessed lights no longer block the landing spot, and they stay where they are. Standing lamps still block the spot.
 2026-11-30 — The description was rewritten for players. It now states the workshop build cost, the range and cargo capacity of Odyssey Transport Shuttle, and the limit of three mechanitor ships for one mechanitor.

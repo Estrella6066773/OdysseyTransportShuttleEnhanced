@@ -11,7 +11,8 @@ namespace OdysseyTransportShuttleEnhanced
     /// 联动关系：CompMechanitorShuttleLink 在绑定、解除、摧毁时调用 AddShuttle / RemoveShuttle。
     /// CurStage 的 statOffsets 写入 MechBandwidth，Pawn_MechanitorTracker.TotalBandwidth 读这个属性。
     /// 数量变化时要先丢掉缓存的 HediffStage，再 Notify_BandwidthChanged，否则控制名单还按旧带宽算。
-    /// Patch_CommandRange 通过 Of 和 Covers 读取这份名单。
+    /// Patch_CanCommandTo 与 Patch_InMechanitorCommandRange 通过 Of 和 Covers 读取这份名单。
+    /// Covers 的地图参数是命令或机械族所在的地图，可以和机械师当前所在的地图不同。
     ///
     /// 注意：建筑 tickerType 为 Normal，飞船飞在世界地图上时组件不再 Tick。
     /// 本 Hediff 跟着机械师走，用 PostTickInterval 把已经摧毁的飞船剔掉。取消生成但没摧毁的飞船要留着，带宽才不会在飞行中断掉。
@@ -147,9 +148,12 @@ namespace OdysseyTransportShuttleEnhanced
             return false;
         }
 
-        public void DrawRadii(Pawn_MechanitorTracker tracker)
+        /// <summary>
+        /// 在指定地图上画出已生成飞船的控制圈。调用方传入玩家当前正在看的地图。
+        /// 谓词只保留这张地图内的格子；跨地图时不能再问 CanCommandTo，那个方法只认机械师自己的地图。
+        /// </summary>
+        public void DrawRadiiOn(Map map)
         {
-            Map map = tracker.Pawn.MapHeld;
             if (map == null)
             {
                 return;
@@ -163,7 +167,7 @@ namespace OdysseyTransportShuttleEnhanced
                     continue;
                 }
 
-                GenDraw.DrawRadiusRing(shuttle.Position, CommandRadius, Color.white, (IntVec3 cell) => tracker.CanCommandTo(cell));
+                GenDraw.DrawRadiusRing(shuttle.Position, CommandRadius, Color.white, (IntVec3 cell) => cell.InBounds(map));
             }
         }
 
